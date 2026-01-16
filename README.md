@@ -18,6 +18,7 @@ PDF Squeeze/
 ├── assets/
 │   ├── fonts/
 │   └── icons/
+```
 # PDF Squeeze
 
 PDF Squeeze compresses PDF files with minimal quality loss so they are easier to share and store.
